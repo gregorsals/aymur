@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#f3eadc"/>
+  <text
+    x="50"
+    y="70"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="72"
+    font-style="italic"
+    font-weight="bold"
+    fill="#a51f24">A</text>
+</svg>
