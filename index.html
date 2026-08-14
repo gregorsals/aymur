@@ -3,21 +3,69 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
   <title>AYMUR | İç Giyim</title>
-  <meta name="description" content="AYMUR İç Giyim, Balıkesir. Since 1991.">
 
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="description"
+        content="Değişen yıllar, değişmeyen kalite. İç giyimden ev giyimine, günlük seçimlerden özel başlangıçlara. AYMUR, Balıkesir. Since 1991.">
+
+  <!-- Favicon -->
+  <link rel="icon"
+        type="image/svg+xml"
+        href="/favicon.svg">
+
+
+  <!-- Link önizlemesi / Open Graph -->
+  <meta property="og:type"
+        content="website">
+
+  <meta property="og:site_name"
+        content="AYMUR">
+
+  <meta property="og:title"
+        content="AYMUR | İç Giyim">
+
+  <meta property="og:description"
+        content="Değişen yıllar, değişmeyen kalite. İç giyimden ev giyimine, günlük seçimlerden özel başlangıçlara.">
+
+  <meta property="og:url"
+        content="https://aymur.com.tr/">
+
+  <meta property="og:image"
+        content="https://aymur.com.tr/03EDE4FB-AD9E-478D-803A-FF52ACDDBACE.png">
+
+  <meta property="og:image:alt"
+        content="AYMUR İç Giyim - Since 1991">
+
+
+  <!-- X / Twitter ve destekleyen diğer platformlar -->
+  <meta name="twitter:card"
+        content="summary_large_image">
+
+  <meta name="twitter:title"
+        content="AYMUR | İç Giyim">
+
+  <meta name="twitter:description"
+        content="Değişen yıllar, değişmeyen kalite. İç giyimden ev giyimine, günlük seçimlerden özel başlangıçlara.">
+
+  <meta name="twitter:image"
+        content="https://aymur.com.tr/03EDE4FB-AD9E-478D-803A-FF52ACDDBACE.png">
+
 
   <style>
-    html, body {
+
+    html,
+    body {
       margin: 0;
       padding: 0;
       width: 100%;
       height: 100%;
       background: #f3eadc;
     }
+
 
     body {
       min-height: 100dvh;
@@ -27,47 +75,125 @@
       overflow: hidden;
     }
 
+
+    /*
+      Ana görsel
+      Mevcut -35px konumu korunuyor.
+    */
     .hero {
       position: relative;
       display: inline-block;
+
       max-width: 100vw;
       max-height: 100dvh;
+
       transform: translateY(-35px);
+
+      animation: aymurEntrance 0.7s ease-out both;
     }
+
 
     .hero img {
       display: block;
+
       width: auto;
       height: auto;
+
       max-width: 100vw;
       max-height: 100dvh;
+
       object-fit: contain;
     }
 
+
+    /*
+      Sayfa açılış animasyonu.
+      Görsel çok hafif aşağıdan gelip netleşiyor.
+    */
+    @keyframes aymurEntrance {
+
+      from {
+        opacity: 0;
+        transform: translateY(-25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(-35px);
+      }
+
+    }
+
+
+    /*
+      Görsel üzerindeki görünmez
+      tıklanabilir alanlar.
+    */
     .hotspot {
       position: absolute;
       display: block;
       z-index: 2;
+
       cursor: pointer;
+
+      -webkit-tap-highlight-color: transparent;
+
+      transition:
+        transform 0.15s ease,
+        opacity 0.15s ease;
     }
+
+
+    /*
+      Parmağınla bastığında çok hafif
+      dokunma geri bildirimi.
+    */
+    .hotspot:active {
+      transform: scale(0.96);
+      opacity: 0.75;
+    }
+
 
     /* Instagram: @aymur1991 */
     .instagram {
       left: 29%;
       top: 83%;
+
       width: 18%;
       height: 7%;
     }
+
 
     /* Adres: Atalar Cad. No: 3, Balıkesir */
     .address {
       left: 47%;
       top: 83%;
+
       width: 31%;
       height: 7%;
     }
+
+
+    /*
+      Telefonda hareket azaltma ayarı açık olan
+      kullanıcılar için animasyonu kapatır.
+    */
+    @media (prefers-reduced-motion: reduce) {
+
+      .hero {
+        animation: none;
+      }
+
+      .hotspot {
+        transition: none;
+      }
+
+    }
+
   </style>
+
 </head>
+
 
 <body>
 
@@ -75,25 +201,30 @@
 
     <img
       src="03EDE4FB-AD9E-478D-803A-FF52ACDDBACE.png"
-      alt="Aymur İç Giyim - Since 1991">
+      alt="AYMUR İç Giyim - Since 1991">
 
+
+    <!-- Instagram -->
     <a
       class="hotspot instagram"
       href="https://www.instagram.com/aymur1991/"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Aymur Instagram">
+      aria-label="AYMUR Instagram">
     </a>
 
+
+    <!-- Google Maps -->
     <a
       class="hotspot address"
       href="https://www.google.com/maps/search/?api=1&query=Atalar+Cad.+No%3A+3+Balikesir"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Aymur mağazasını haritada görüntüle">
+      aria-label="AYMUR mağazasını haritada görüntüle">
     </a>
 
   </div>
 
 </body>
+
 </html>
